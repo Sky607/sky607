@@ -19,7 +19,6 @@ class ShashiKumarYadav:
     def __init__(self):
         self.name       = "Shashi Kumar Yadav"
         self.role       = "Backend Developer"
-        self.experience = "1 Year"
         self.location   = "India 🇮🇳"
         self.email      = "shashiyadav4097@gmail.com"
         self.github     = "github.com/Sky607"
@@ -30,6 +29,7 @@ class ShashiKumarYadav:
             "WhatsApp & third-party API integrations",
             "Async task processing with Celery",
             "Containerization with Docker",
+            "Caching with Redis",
         ]
 
     def fun_fact(self):
